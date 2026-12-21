@@ -13,8 +13,7 @@
 # limitations under the License.
 
 name: hermes-ple
-model_api: openai-compatible/deepseek-chat
-model_base_url: https://api.deepseek.com
+model_api: google-cloud/claude-opus-5-5
 install: >-
   npm ci --prefix {src} --no-fund --no-audit
   && uv venv --python 3.12 /opt/harness/venv
